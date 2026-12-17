@@ -102,7 +102,10 @@
             margin: 0 auto 15px;
         }
         @keyframes spin { to { transform: rotate(360deg); } }
-        #info { position: fixed; bottom: 15px; left: 15px; font-size: 0.7em; color: #666; max-width: 300px; }
+        #info { position: fixed; bottom: 15px; left: 15px; font-size: 0.7em; color: #666; max-width: min(620px, calc(100vw - 200px)); line-height: 1.45; z-index: 50; }
+        #info .credits { color: #777; }
+        #info a { color: #8a8a8a; text-decoration: underline; text-decoration-color: #555; }
+        #info a:hover { color: #f0d890; }
         #model-info { color: #888; font-size: 0.75em; margin-top: 8px; padding-top: 8px; border-top: 1px solid #333; }
         #scale-note { 
             position: fixed; 
@@ -291,7 +294,11 @@
     </div>
     
     <div id="canvas-container"></div>
-    <div id="info">Drag to rotate | Scroll to zoom</div>
+    <div id="info">
+        <div class="credits">Field models: <a href="https://www.ncei.noaa.gov/products/international-geomagnetic-reference-field" target="_blank" rel="noopener">IGRF</a> (2020 epoch) · JRM33 (Connerney et al. 2022) + Con2020 · Cassini 11 (Dougherty et al. 2018) · GSFC Q3 · GSFC O8, computed with <a href="https://github.com/mattkjames7/libinternalfield" target="_blank" rel="noopener">libinternalfield</a> and <a href="https://github.com/mattkjames7/con2020" target="_blank" rel="noopener">con2020</a> (M. James).</div>
+        <div class="credits">Jupiter, Saturn and Neptune maps: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>). Rendering: <a href="https://threejs.org/" target="_blank" rel="noopener">Three.js</a>.</div>
+        <div>Drag to rotate | Scroll to zoom</div>
+    </div>
     <div id="scale-note">moons not to scale</div>
     
     <div id="center-on-panel">
