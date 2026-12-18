@@ -117,9 +117,12 @@
             font-style: italic; 
             display: none;
         }
+        .more-anim { display: block; margin: 0 0 6px; color: #9aa8b6; font-size: 12px; text-decoration: none; }
+        .more-anim:hover, .more-anim:focus-visible { color: #fff; text-decoration: underline; }
+        @media (max-width: 480px) { #planet-selector #planet-dropdown { min-width: 116px; width: 116px; } }
         #planet-selector {
             position: fixed;
-            top: 15px;
+            top: 10px;
             left: 15px;
             z-index: 100;
         }
@@ -190,6 +193,7 @@
     </div>
     
     <div id="planet-selector">
+        <a class="more-anim" href="https://odonoghuespace.github.io/interactive-tools/">← More animations</a>
         <select id="planet-dropdown">
             <option value="earth">Earth</option>
             <option value="jupiter">Jupiter</option>
